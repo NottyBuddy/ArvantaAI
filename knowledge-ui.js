@@ -90,7 +90,7 @@
         const selectedDocs=card.key==="outbound"
           ?docs.filter(doc=>doc.title==="IndiFrame Outbound End-to-End Call Script (December 2026)")
           :card.key==="scenario"
-            ?docs.filter(doc=>doc.title==="IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)")
+            ?docs.filter(doc=>doc.title==="IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)"||doc.title==="IndiFrame Scenario Scripts — English")
             :card.key==="inbound"
               ?docs.filter(doc=>doc.title==="IndiFrame Inbound End-to-End Call Script (December 2026)")
               :card.key==="hindi"
