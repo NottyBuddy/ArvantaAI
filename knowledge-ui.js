@@ -1,6 +1,6 @@
 (async function(){
   const targets = {
-    scripts: d => ["IndiFrame Outbound End-to-End Call Script (December 2026)","IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)","IndiFrame Inbound End-to-End Call Script (December 2026)"].includes(d.title),
+    scripts: d => ["IndiFrame Outbound End-to-End Call Script (December 2026)","IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)","IndiFrame Inbound End-to-End Call Script (December 2026)","IndiFrame Scenario Scripts — English","IndiFrame Scenario Scripts — Hinglish (Roman Hindi)","IndiFrame Scenario Scripts — Telugu (Roman)"].includes(d.title),
     faqs: d => d.title === "IndiFrame Customer Questions & Objection Handling Guide (December 2026)",
     quick: d => ["Lead stages and routing","Retry cadence and unreachable leads","Protected accounts","CRM activity and callback","Directory and serviceability guardrails","Service area matrix"].includes(d.section),
     brand: d => ["Final Brand & Product SOP","IndiFrame Brochure"].includes(d.title),
@@ -93,7 +93,11 @@
             ?docs.filter(doc=>doc.title==="IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)")
             :card.key==="inbound"
               ?docs.filter(doc=>doc.title==="IndiFrame Inbound End-to-End Call Script (December 2026)")
-              :[];
+              :card.key==="hindi"
+                ?docs.filter(doc=>doc.title==="IndiFrame Scenario Scripts — Hinglish (Roman Hindi)")
+                :card.key==="telugu"
+                  ?docs.filter(doc=>doc.title==="IndiFrame Scenario Scripts — Telugu (Roman)")
+                  :[];
         if(selectedDocs.length){
           selectedDocs.forEach(doc=>{
             const section=document.createElement("details");
