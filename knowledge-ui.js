@@ -99,16 +99,8 @@
                   ?docs.filter(doc=>doc.title==="IndiFrame Scenario Scripts — Telugu (Roman)")
                   :[];
         if(selectedDocs.length){
-          selectedDocs.forEach(doc=>{
-            const section=document.createElement("details");
-            section.className="script-hub-section";
-            const heading=document.createElement("summary");
-            heading.textContent=doc.section;
-            const content=document.createElement("div");
-            content.textContent=doc.content;
-            section.append(heading,content);
-            body.append(section);
-          });
+          body.classList.add("script-full-content");
+          body.textContent=selectedDocs.map(doc=>doc.content).join("\n\n");
         }else{
           body.textContent="Approved source content for this language handbook has not been added yet.";
         }
