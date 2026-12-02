@@ -1,9 +1,9 @@
 (async function(){
   const targets = {
     scripts: d => ["IndiFrame Outbound End-to-End Call Script (December 2026)","IndiFrame Outbound End-to-End Call Script (Scenario-wise, December 2026)","IndiFrame Inbound End-to-End Call Script (December 2026)","IndiFrame Scenario Scripts — English","IndiFrame Scenario Scripts — Hinglish (Roman Hindi)","IndiFrame Scenario Scripts — Telugu (Roman)"].includes(d.title),
-    faqs: d => d.title === "IndiFrame Customer Questions & Objection Handling Guide (December 2026)",
+    faqs: d => ["IndiFrame Customer Questions & Objection Handling Guide (December 2026)","FAQ Bank — Full Source (December 2026)"].includes(d.title),
     quick: d => ["Lead stages and routing","Retry cadence and unreachable leads","Protected accounts","CRM activity and callback","Directory and serviceability guardrails","Service area matrix"].includes(d.section),
-    brand: d => ["Final Brand & Product SOP","IndiFrame Brochure"].includes(d.title),
+    brand: d => ["Final Brand & Product SOP","IndiFrame Brochure","IndiFrame Brochure — Full Source (December 2026)"].includes(d.title),
     team: d => ["Experience centre and dealer display directory","Service area matrix"].includes(d.section)
   };
   const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
